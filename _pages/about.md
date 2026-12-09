@@ -50,7 +50,6 @@ Before my career in finance, I competed in cycling at a **national level in Fran
 
 ## Leadership
 
-**President**, Kryptosphere Boston (Sep. 2026 to present): leading the US expansion of a student organization focused on tech, Web3, and business analytics.  
 **Vice President**, Outrun Society, Hult Running & Networking Club (Sep. 2026 to present).
 
 ## Skills
