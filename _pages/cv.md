@@ -1,82 +1,88 @@
 ---
 layout: archive
-title: "CV"
+title: "Resume"
+description: "Thibault Fieve resume: L'Oréal manufacturing finance, cost accounting, budgeting, P&L consolidation, SAP, Power BI and data analytics."
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+<div class="career-resume-tools"><p>Manufacturing Finance · FP&amp;A · Operations Finance · Data Analytics</p><button type="button" onclick="window.print()" class="career-button">Print / Save as PDF</button></div>
+
+## Professional Summary
+
+Business Analytics Master's candidate with manufacturing finance experience at L'Oréal. Experience supporting **monthly close, cost center analysis, standard costing, budget preparation and P&L reporting**, combined with SAP, Python, SQL, Power BI and reporting automation. Seeking full-time roles from **August 2027**, with a strong interest in Michigan.
+
+## Experience
+
+### Financial Controller, Operations — L'Oréal
+*Rambouillet, France · September 2025 – July 2026*
+
+- Reduced preparation time for recurring financial reports by approximately **75–80% (five working days to one)** using SAP scripts, VBA, Power Automate and Python, for a **16-line manufacturing plant**.
+- Delivered monthly financial close and cost variance summaries, including substitution variances, for plant controllers, manufacturing managers and the CFO Operations using **SAP ERP (CO, HANA)**.
+- Explained budget variances and investigated abnormalities by comparing **standard vs. actual costs** and validating standard costs.
+- Calculated standard manufacturing costs for new shampoo products using **BOM, scrap, yield, prices and manufacturing overhead**.
+- Contributed to **budget preparation and P&L reporting**, consolidating input reports in SAP.
+- Built **Power BI** dashboards on **PPV and inventory variances** for senior stakeholders.
 
 ## Education
 
 **Hult International Business School** · Boston, MA  
-MS in Business Analytics · Expected Aug. 2027  
-*Coursework: Machine Learning, Python, SQL, Business Intelligence, Natural Language Processing, Big Data (Spark, Hadoop), Statistical Modeling*
+Master of Science in Business Analytics · **Expected August 2027**  
+Relevant studies: Statistical Modeling, Machine Learning, Python, SQL, Business Intelligence.
 
-**Massachusetts Institute of Technology (MIT)** · Online  
-MicroMasters in Statistics & Data Science · May 2026 to Apr. 2027  
-*Probability Theory, Statistics, Machine Learning with Python, Data Analysis*
+**Massachusetts Institute of Technology** · Online  
+MicroMasters in Statistics & Data Science · **May 2026 – April 2027 (in progress)**  
+Probability Theory, Statistics, Machine Learning with Python, Data Analysis.
 
 **ESLSCA Business School** · Paris, France  
-MBA coursework (Year 1), Finance and Data Science · 2025 to 2026 · GPA 3.8/4.0
+MBA coursework (Year 1), Finance and Data Science · 2025–2026 · GPA: 3.8/4.0.
 
 **PPA Sport Business School** · Paris, France  
-Bachelor in Sports Business Management · 2022 to 2025
+Bachelor in Sports Business Management · 2022–2025.
 
----
+## Selected Analytics Projects
 
-## Experience
+**[Insurance Cost Prediction Model](/insurance/)** · Python, scikit-learn, statsmodels, Tableau · 2026
 
-**Financial Controller, Operations**  
-L'Oréal · Rambouillet, France · Sep. 2025 to Jul. 2026
-- Automated recurring reporting for a plant with 16 production lines (SAP scripts, VBA, Power Automate, Python), cutting preparation time by about 75 to 80% on the reports concerned (from about five working days to about one)
-- Built Power BI dashboards consolidating purchase price variance and inventory variance data for plant controllers and senior management
-- Analyzed industrial cost structures (standard vs. actual costs) across production batches to support root-cause analysis of budget deviations in a SAP ERP environment
+- Compared OLS, Gamma GLM and Random Forest on **1,337 policyholders**.
+- Reduced mean absolute error by **$1,089 versus OLS** (bootstrap 95% CI: **$702–$1,513**).
+- Presented a five-tier risk segmentation through **six Tableau sheets and two dashboards**.
 
----
+**[MLB Salary Arbitration](/mlb-salary/)** · MySQL, Python · 2026
 
-## Book in Preparation
+- Analyzed eight seasons of salary data to compare outcomes by player position.
 
-**[The Autonomous Manufacturing Finance Framework](/book/)**: *A Practical Introduction to ERP Automation, Financial Analytics, and Agentic AI with Python* · Manuscript expected early 2027
-- Introduces M-FAME, a five-module framework for automating finance processes in manufacturing plants
-- Hands-on Python labs on a fully synthetic 16-line plant dataset
+**[Manufacturing Finance Analytics — Planned Demonstration](/manufacturing-finance/)**
 
----
-
-## Projects
-
-**Insurance Cost Prediction Model** · Python, scikit-learn, statsmodels · 2026
-- Compared three models (linear regression, GLM, Random Forest) on 1,337 policyholders to find the main cost drivers; smoking combined with a high BMI explained 86% of the variation in costs
-- Random Forest lowered the average prediction error by $1,089 versus the linear model, a statistically significant gain (95% CI: $702 to $1,513, 10,000 bootstrap samples)
-
-**MLB Salary Arbitration** · MySQL, Python · 2026
-- Analyzed eight seasons of MLB salary data to compare arbitration raises by player position
-
-**Parkinson's Disease Prediction** · Python, NumPy, scikit-learn · 2026
-- Built OLS regression from scratch on 195 voice recordings
-
----
-
-## Leadership
-
-**President**, Kryptosphere · Boston, MA · Sep. 2026 to present  
-**Vice President**, Outrun Society (Hult Running & Networking Club) · Boston, MA · Sep. 2026 to present
-
----
+- Planned, synthetic-data demonstration of standard-vs-actual cost variance, PPV and operational reporting; **not yet a completed project**.
 
 ## Technical Skills
 
-**Finance & ERP:** Cost controlling, standard costing, variance analysis, financial close, SAP (CO, HANA, SAP GUI)  
-**Programming & Automation:** Python (Pandas, NumPy, scikit-learn, statsmodels, Matplotlib, Seaborn), SQL (PostgreSQL, MySQL), R, VBA, Power Automate  
-**Statistics & ML:** Linear & logistic regression, GLM, Random Forest, XGBoost, cross-validation, bootstrap inference  
-**Tools:** Power BI, Tableau, Excel (advanced), Git/GitHub, Jupyter, LaTeX  
-**Languages:** French (native), English (fluent)
+**Manufacturing & Operations Finance:** Cost Accounting, Standard Costing, Product Costing, Cost Center Analysis, Budget Variance Analysis, Manufacturing Overhead, Month-End Close, PPV, Inventory Analysis, BOM.
+
+**FP&A & Business Planning:** Financial Analysis, Budget Preparation, P&L Consolidation, Financial Reporting, Management Reporting, Business Performance Analysis.
+
+**Data Analytics & BI:** Python (Pandas, NumPy, scikit-learn, statsmodels), SQL, R, Power BI, Tableau, Statistical Analysis, Regression, Predictive Modeling.
+
+**ERP, Tools & Automation:** SAP ERP (CO, HANA), Excel (Advanced), Power Query, VBA, Power Automate, SAP Scripting, PowerPoint, Jupyter, Git.
+
+**Languages:** French (Native), English (Fluent), Japanese (Learning).
+
+## Leadership & Sport
+
+**President**, Kryptosphere Boston · September 2026–present.  
+**Vice President**, Outrun Society (Hult) · September 2026–present.
+
+Former national-level competitive cyclist in France. Sport developed discipline, persistence, adaptability, teamwork, and performance under pressure.
+
+## Writing
+
+**[The Autonomous Manufacturing Finance Framework](/book/)** — technical book in preparation; not yet published.
 
 ---
 
-## Memberships
+[LinkedIn](https://www.linkedin.com/in/thibault-fieve/) · [GitHub](https://github.com/thibaultfieve) · [Email](mailto:tfieve@student.hult.edu)
 
-**AMIA** (American Medical Informatics Association) · 2026  
-**OHDSI** Community · 2026
+*This web resume is formatted for printing. Choose “Save as PDF” in your browser's print dialog. It is not an employer-issued document.*

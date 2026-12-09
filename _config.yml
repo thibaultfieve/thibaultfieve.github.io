@@ -3,7 +3,7 @@ site_theme               : "default"
 title                    : "Thibault Fieve"
 title_separator          : "-"
 name                     : &name "Thibault Fieve"
-description              : &description "Finance and analytics: manufacturing cost control, ERP automation, and data science"
+description              : &description "Thibault Fieve | Manufacturing Finance, FP&A, Cost Accounting, SAP, Power BI, Python and Data Analytics & Automation"
 url                      : https://thibaultfieve.github.io
 baseurl                  : ""
 repository               : "thibaultfieve/thibaultfieve.github.io"
@@ -12,7 +12,7 @@ author:
   avatar           : "Profile.png"
   name             : "Thibault Fieve"
   pronouns         :
-  bio              : "Finance & analytics. MS Business Analytics candidate at Hult. Writing a book on manufacturing finance automation."
+  bio              : "Manufacturing Finance · FP&A · Data Analytics & Automation | Hult MS Business Analytics 2027 | Former L’Oréal Financial Controller"
   location         : "Boston, MA"
   employer         :
   uri              :

@@ -1,47 +1,39 @@
 ---
 layout: single
 title: "The Autonomous Manufacturing Finance Framework"
+description: "Work-in-progress technical manuscript on ERP data, finance automation, manufacturing cost analytics and AI with Python."
 permalink: /book/
 author_profile: true
 ---
 
 *A Practical Introduction to ERP Automation, Financial Analytics, and Agentic AI with Python*
 
-**Thibault Fieve** · Book in preparation · Manuscript expected early 2027
+**Thibault Fieve · Work in Progress · Not yet published**
 
----
+## Why this book?
 
-## Why this book
+Manufacturing plants generate extensive cost and operations data in their ERP systems, but financial controlling often still involves manual exports, spreadsheet updates and repeated variance checks. This work in progress explores ways to improve reporting speed, data quality and the time available for financial analysis.
 
-Manufacturing plants produce large volumes of cost and operations data in their ERP systems. Yet much of the financial controlling work built on that data is still manual: exporting tables, rebuilding spreadsheets, and checking variances by hand. This slows down decisions and leaves less time for analysis.
+## Proposed M-FAME framework
 
-This book offers a practical, reproducible way to automate that work. It is written for finance and controlling professionals, analysts, and students who want to move from manual reporting to automated, data-driven cost control.
+The manuscript explores five modules:
 
-## The M-FAME framework
+1. **ERP data integration:** organizing production, finance and purchasing data.
+2. **Workflow automation:** reducing repetitive reporting steps.
+3. **Financial intelligence:** standard costs, variances, budgeting and forecasts.
+4. **Human-reviewed AI:** supporting controllers with assisted analysis rather than replacing review.
+5. **Performance measurement:** tracking time saved and data quality.
 
-The book introduces **M-FAME**, a framework built around five modules:
+## Planned structure
 
-1. **ERP data integration**: extracting and structuring cost, production, and purchasing data.
-2. **Workflow automation**: automating recurring reports and the financial close.
-3. **Financial intelligence**: variance analysis, cost modeling, and forecasting.
-4. **AI agent layer**: using AI agents to support controllers in routine tasks, under human review.
-5. **Performance measurement**: measuring time saved, data quality, and decision impact.
+Twelve chapters across foundations, methods, intelligent systems, and evaluation.
 
-## Structure
+## Example labs
 
-Twelve chapters in four parts:
-
-- **Part I: Foundations**: manufacturing finance, ERP data, and cost controlling.
-- **Part II: Methods and Implementation**: data pipelines, report automation, and variance analytics.
-- **Part III: Intelligent Systems**: machine learning and AI agents for finance operations.
-- **Part IV: Evaluation and Scalability**: an applied case study, measurement, and the full M-FAME framework.
-
-Each chapter follows the same path: concepts, mathematical formulation, Python implementation, a hands-on lab, results, and exercises.
-
-## Hands-on labs
-
-All labs use **NovaCos Manufacturing Inc.**, a fictional US cosmetics plant with 16 production lines and 24 months of simulated ERP data. The dataset is **fully synthetic**, so readers can run every example without access to a real company's systems. Notebooks and data will be shared in a public GitHub repository.
+The proposed exercises use **NovaCos Manufacturing Inc.**, a fictional cosmetics plant with simulated ERP data. Any shared code or examples will use **fully synthetic data** rather than confidential employer information.
 
 ## Status
 
-Writing in progress. This page will be updated as chapters are completed.
+The manuscript is in preparation. Chapter previews, notebooks and sample datasets will be linked here when available. No publication date is guaranteed.
+
+[Back to portfolio](/) · [See projects](/projects/)
