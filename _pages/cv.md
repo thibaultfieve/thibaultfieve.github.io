@@ -64,7 +64,6 @@ L'Oréal · Rambouillet, France · Sep. 2025 to Jul. 2026
 
 ## Leadership
 
-**President**, Kryptosphere · Boston, MA · Sep. 2026 to present  
 **Vice President**, Outrun Society (Hult Running & Networking Club) · Boston, MA · Sep. 2026 to present
 
 ---
