@@ -62,10 +62,6 @@ L'Oréal · Rambouillet, France · Sep. 2025 to Jul. 2026
 
 ---
 
-## Leadership
-
-**Vice President**, Outrun Society (Hult Running & Networking Club) · Boston, MA · Sep. 2026 to present
-
 ---
 
 ## Technical Skills
