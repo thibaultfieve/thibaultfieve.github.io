@@ -50,7 +50,6 @@ Before my career in finance, I competed in cycling at a **national level in Fran
 
 ## Leadership
 
-**Vice President**, Outrun Society, Hult Running & Networking Club (Sep. 2026 to present).
 
 ## Skills
 
