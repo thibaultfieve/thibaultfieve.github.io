@@ -48,9 +48,6 @@ I analyzed eight seasons of Major League Baseball salary data to test whether pl
 
 Before my career in finance, I competed in cycling at a **national level in France**. High-level sport taught me discipline, persistence, teamwork, time management, how to handle pressure, and the importance of adapting after setbacks. I bring the same mindset to my work.
 
-## Leadership
-
-
 ## Skills
 
 **Manufacturing & Operations Finance:** cost accounting, standard costing, product costing, cost center analysis, cost analysis, variance analysis, purchase price variance (PPV), inventory analysis, Bill of Materials (BOM), manufacturing overhead, month-end close.
